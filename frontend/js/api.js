@@ -3,7 +3,11 @@
 const configuredApiBase = window.CINEMATCH_API_URL;
 const isLocalFrontend = ["localhost", "127.0.0.1"].includes(window.location.hostname);
 const API_BASE = String(
-  configuredApiBase ?? (isLocalFrontend ? "http://127.0.0.1:8000" : "")
+  configuredApiBase ?? (
+    isLocalFrontend
+      ? "http://127.0.0.1:8000"
+      : "https://cinematch-api-veit.onrender.com"
+  )
 ).replace(/\/+$/, "");
 
 async function apiRequest(path, options = {}) {
