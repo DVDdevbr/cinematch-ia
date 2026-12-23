@@ -1,0 +1,1718 @@
+{
+  "film-01": {
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      {
+        "name": "Leonardo DiCaprio",
+        "character": "Dom Cobb"
+      },
+      {
+        "name": "Joseph Gordon-Levitt",
+        "character": "Arthur"
+      },
+      {
+        "name": "Ken Watanabe",
+        "character": "Saito"
+      },
+      {
+        "name": "Tom Hardy",
+        "character": "Eames"
+      },
+      {
+        "name": "Elliot Page",
+        "character": "Ariadne"
+      },
+      {
+        "name": "Dileep Rao",
+        "character": "Yusuf"
+      },
+      {
+        "name": "Cillian Murphy",
+        "character": "Robert Fischer, Jr."
+      },
+      {
+        "name": "Tom Berenger",
+        "character": "Peter Browning"
+      },
+      {
+        "name": "Marion Cotillard",
+        "character": "Mal Cobb"
+      },
+      {
+        "name": "Pete Postlethwaite",
+        "character": "Maurice Fischer"
+      }
+    ],
+    "providers": [
+      {
+        "name": "HBO Max",
+        "category": "Assinatura",
+        "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "provider_id": 1899
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "provider_id": 1825
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "provider_id": 2
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel",
+        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "provider_id": 10
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/27205-inception/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-02": {
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      {
+        "name": "Matthew McConaughey",
+        "character": "Cooper"
+      },
+      {
+        "name": "Anne Hathaway",
+        "character": "Brand"
+      },
+      {
+        "name": "Michael Caine",
+        "character": "Professor Brand"
+      },
+      {
+        "name": "Jessica Chastain",
+        "character": "Murph"
+      },
+      {
+        "name": "Casey Affleck",
+        "character": "Tom"
+      },
+      {
+        "name": "Wes Bentley",
+        "character": "Doyle"
+      },
+      {
+        "name": "Topher Grace",
+        "character": "Getty"
+      },
+      {
+        "name": "Mackenzie Foy",
+        "character": "Murph (10 Yrs.)"
+      },
+      {
+        "name": "Ellen Burstyn",
+        "character": "Murph (older)"
+      },
+      {
+        "name": "John Lithgow",
+        "character": "Donald"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura",
+        "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "provider_id": 119
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura",
+        "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "provider_id": 1899
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "provider_id": 1825
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura",
+        "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "provider_id": 2100
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "provider_id": 2
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel",
+        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "provider_id": 10
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/157336-interstellar/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-03": {
+    "directors": [
+      "Bong Joon-ho"
+    ],
+    "cast": [
+      {
+        "name": "Song Kang-ho",
+        "character": "Kim Ki-taek"
+      },
+      {
+        "name": "Lee Sun-kyun",
+        "character": "Park Dong-ik"
+      },
+      {
+        "name": "Cho Yeo-jeong",
+        "character": "Yeon-kyo"
+      },
+      {
+        "name": "Woo-sik Choi",
+        "character": "Ki-woo"
+      },
+      {
+        "name": "Park So-dam",
+        "character": "Ki-jung"
+      },
+      {
+        "name": "Lee Jung-eun",
+        "character": "Moon-gwang"
+      },
+      {
+        "name": "Jang Hye-jin",
+        "character": "Chung-sook"
+      },
+      {
+        "name": "박명훈",
+        "character": "Geun-se"
+      },
+      {
+        "name": "Jung Zi-so",
+        "character": "Da-hye"
+      },
+      {
+        "name": "정현준",
+        "character": "Da-song"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura",
+        "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "provider_id": 8
+      },
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura",
+        "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "provider_id": 119
+      },
+      {
+        "name": "Claro tv+",
+        "category": "Assinatura",
+        "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
+        "logo_path": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
+        "provider_id": 484
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura",
+        "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "provider_id": 1796
+      },
+      {
+        "name": "Telecine Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/jRpdu5KkWx8ZvPCmBY5c4YHhWuK.png",
+        "logo_path": "/jRpdu5KkWx8ZvPCmBY5c4YHhWuK.png",
+        "provider_id": 2156
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura",
+        "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "provider_id": 2100
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "provider_id": 2
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/496243-gisaengchung/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-04": {
+    "directors": [
+      "Rian Johnson"
+    ],
+    "cast": [
+      {
+        "name": "Daniel Craig",
+        "character": "Benoit Blanc"
+      },
+      {
+        "name": "Chris Evans",
+        "character": "Ransom Drysdale"
+      },
+      {
+        "name": "Ana de Armas",
+        "character": "Marta Cabrera"
+      },
+      {
+        "name": "Jamie Lee Curtis",
+        "character": "Linda Drysdale"
+      },
+      {
+        "name": "Michael Shannon",
+        "character": "Walt Thrombey"
+      },
+      {
+        "name": "Don Johnson",
+        "character": "Richard Drysdale"
+      },
+      {
+        "name": "Toni Collette",
+        "character": "Joni Thrombey"
+      },
+      {
+        "name": "LaKeith Stanfield",
+        "character": "Lieutenant Elliott"
+      },
+      {
+        "name": "Christopher Plummer",
+        "character": "Harlan Thrombey"
+      },
+      {
+        "name": "Katherine Langford",
+        "character": "Meg Thrombey"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Sony One Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png",
+        "logo_path": "/COoISLyfBkZ9Vgr5NbjmnxacSb.png",
+        "provider_id": 2161
+      },
+      {
+        "name": "Universal+ Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png",
+        "logo_path": "/j3Q750FwRyIejO5MrNu25Kia57.png",
+        "provider_id": 1889
+      },
+      {
+        "name": "Claro video",
+        "category": "Aluguel",
+        "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+        "logo_path": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+        "provider_id": 167
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+        "provider_id": 2
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel",
+        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "provider_id": 10
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/546554-knives-out/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-05": {
+    "directors": [
+      "Peter Weir"
+    ],
+    "cast": [
+      {
+        "name": "Jim Carrey",
+        "character": "Truman Burbank"
+      },
+      {
+        "name": "Ed Harris",
+        "character": "Christof"
+      },
+      {
+        "name": "Laura Linney",
+        "character": "Meryl"
+      },
+      {
+        "name": "Noah Emmerich",
+        "character": "Marlon"
+      },
+      {
+        "name": "Natascha McElhone",
+        "character": "Lauren / Sylvia"
+      },
+      {
+        "name": "Holland Taylor",
+        "character": "Truman's Mother"
+      },
+      {
+        "name": "Paul Giamatti",
+        "character": "Control Room Director"
+      },
+      {
+        "name": "Brian Delate",
+        "character": "Truman's Father"
+      },
+      {
+        "name": "Peter Krause",
+        "character": "Lawrence"
+      },
+      {
+        "name": "Blair Slater",
+        "character": "Young Truman"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Mercado Play",
+        "category": "Com anúncios"
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/37165-the-truman-show/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-06": {
+    "directors": [
+      "Damien Chazelle"
+    ],
+    "cast": [
+      {
+        "name": "Miles Teller",
+        "character": "Andrew"
+      },
+      {
+        "name": "J.K. Simmons",
+        "character": "Fletcher"
+      },
+      {
+        "name": "Paul Reiser",
+        "character": "Jim"
+      },
+      {
+        "name": "Melissa Benoist",
+        "character": "Nicole"
+      },
+      {
+        "name": "Austin Stowell",
+        "character": "Ryan"
+      },
+      {
+        "name": "Nate Lang",
+        "character": "Carl"
+      },
+      {
+        "name": "Chris Mulkey",
+        "character": "Uncle Frank"
+      },
+      {
+        "name": "Damon Gupton",
+        "character": "Mr. Kramer"
+      },
+      {
+        "name": "Suanne Spoke",
+        "character": "Aunt Emma"
+      },
+      {
+        "name": "Max Kasch",
+        "character": "Dorm Neighbor"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Sony One Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Claro video",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/244786-whiplash/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-07": {
+    "directors": [
+      "Jordan Peele"
+    ],
+    "cast": [
+      {
+        "name": "Daniel Kaluuya",
+        "character": "Chris Washington"
+      },
+      {
+        "name": "Allison Williams",
+        "character": "Rose Armitage"
+      },
+      {
+        "name": "Catherine Keener",
+        "character": "Missy Armitage"
+      },
+      {
+        "name": "Bradley Whitford",
+        "character": "Dean Armitage"
+      },
+      {
+        "name": "Caleb Landry Jones",
+        "character": "Jeremy Armitage"
+      },
+      {
+        "name": "Marcus Henderson",
+        "character": "Walter"
+      },
+      {
+        "name": "Betty Gabriel",
+        "character": "Georgina"
+      },
+      {
+        "name": "LaKeith Stanfield",
+        "character": "Andre Logan King"
+      },
+      {
+        "name": "Stephen Root",
+        "character": "Jim Hudson"
+      },
+      {
+        "name": "Lil Rel Howery",
+        "character": "Rod Williams"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Telecine Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Claro video",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/419430-get-out/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-08": {
+    "directors": [
+      "George Miller"
+    ],
+    "cast": [
+      {
+        "name": "Tom Hardy",
+        "character": "Max Rockatansky"
+      },
+      {
+        "name": "Charlize Theron",
+        "character": "Imperator Furiosa"
+      },
+      {
+        "name": "Nicholas Hoult",
+        "character": "Nux"
+      },
+      {
+        "name": "Hugh Keays-Byrne",
+        "character": "Immortan Joe"
+      },
+      {
+        "name": "Josh Helman",
+        "character": "Slit"
+      },
+      {
+        "name": "Nathan Jones",
+        "character": "Rictus Erectus"
+      },
+      {
+        "name": "Zoë Kravitz",
+        "character": "Toast the Knowing"
+      },
+      {
+        "name": "Rosie Huntington-Whiteley",
+        "character": "The Splendid Angharad"
+      },
+      {
+        "name": "Riley Keough",
+        "character": "Capable"
+      },
+      {
+        "name": "Abbey Lee",
+        "character": "The Dag"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Apple TV",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Apple TV Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Universal+ Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/76341-mad-max-fury-road/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-09": {
+    "directors": [
+      "Hayao Miyazaki"
+    ],
+    "cast": [
+      {
+        "name": "Rumi Hiiragi",
+        "character": "Chihiro (voice)"
+      },
+      {
+        "name": "Miyu Irino",
+        "character": "Haku (voice)"
+      },
+      {
+        "name": "Mari Natsuki",
+        "character": "Yubaba / Zeniba (voice)"
+      },
+      {
+        "name": "Takashi Naitô",
+        "character": "Father (voice)"
+      },
+      {
+        "name": "Yasuko Sawaguchi",
+        "character": "Mother (voice)"
+      },
+      {
+        "name": "我修院達也",
+        "character": "Aogaeru (voice)"
+      },
+      {
+        "name": "Ryunosuke Kamiki",
+        "character": "Boh (voice)"
+      },
+      {
+        "name": "玉井夕海",
+        "character": "Rin (voice)"
+      },
+      {
+        "name": "大泉洋",
+        "character": "Bandai Frog (voice)"
+      },
+      {
+        "name": "はやし・こば",
+        "character": "River Spirit (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Apple TV Store",
+        "category": "Aluguel"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Aluguel"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "film-10": {
+    "directors": [
+      "Wes Anderson"
+    ],
+    "cast": [
+      {
+        "name": "Ralph Fiennes",
+        "character": "M. Gustave"
+      },
+      {
+        "name": "F. Murray Abraham",
+        "character": "Mr. Moustafa"
+      },
+      {
+        "name": "Tony Revolori",
+        "character": "Zero"
+      },
+      {
+        "name": "Adrien Brody",
+        "character": "Dmitri"
+      },
+      {
+        "name": "Willem Dafoe",
+        "character": "Jopling"
+      },
+      {
+        "name": "Mathieu Amalric",
+        "character": "Serge X."
+      },
+      {
+        "name": "Jeff Goldblum",
+        "character": "Deputy Kovacs"
+      },
+      {
+        "name": "Harvey Keitel",
+        "character": "Ludwig"
+      },
+      {
+        "name": "Jude Law",
+        "character": "Young Author"
+      },
+      {
+        "name": "Bill Murray",
+        "character": "M. Ivan"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Mercado Play",
+        "category": "Com anúncios"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-01": {
+    "directors": [
+      "Baran bo Odar",
+      "Jantje Friese"
+    ],
+    "cast": [
+      {
+        "name": "Louis Hofmann",
+        "character": "Jonas Kahnwald"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/70523-dark/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-02": {
+    "directors": [
+      "Vince Gilligan"
+    ],
+    "cast": [
+      {
+        "name": "Bryan Cranston",
+        "character": "Walter White"
+      },
+      {
+        "name": "Aaron Paul",
+        "character": "Jesse Pinkman"
+      },
+      {
+        "name": "Anna Gunn",
+        "character": "Skyler White"
+      },
+      {
+        "name": "RJ Mitte",
+        "character": "Walter White Jr."
+      },
+      {
+        "name": "Dean Norris",
+        "character": "Hank Schrader"
+      },
+      {
+        "name": "Betsy Brandt",
+        "character": "Marie Schrader"
+      },
+      {
+        "name": "Bob Odenkirk",
+        "character": "Saul Goodman"
+      },
+      {
+        "name": "Jonathan Banks",
+        "character": "Mike Ehrmantraut"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Compra"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/1396-breaking-bad/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-03": {
+    "directors": [
+      "Ross Duffer",
+      "Matt Duffer"
+    ],
+    "cast": [
+      {
+        "name": "Winona Ryder",
+        "character": "Joyce Byers"
+      },
+      {
+        "name": "David Harbour",
+        "character": "Jim Hopper"
+      },
+      {
+        "name": "Millie Bobby Brown",
+        "character": "Eleven / Jane Hopper"
+      },
+      {
+        "name": "Finn Wolfhard",
+        "character": "Mike Wheeler"
+      },
+      {
+        "name": "Gaten Matarazzo",
+        "character": "Dustin Henderson"
+      },
+      {
+        "name": "Caleb McLaughlin",
+        "character": "Lucas Sinclair"
+      },
+      {
+        "name": "Noah Schnapp",
+        "character": "Will Byers"
+      },
+      {
+        "name": "Sadie Sink",
+        "character": "Max Mayfield"
+      },
+      {
+        "name": "Natalia Dyer",
+        "character": "Nancy Wheeler"
+      },
+      {
+        "name": "Charlie Heaton",
+        "character": "Jonathan Byers"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/66732-stranger-things/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-04": {
+    "directors": [
+      "Christopher Storer"
+    ],
+    "cast": [
+      {
+        "name": "Jeremy Allen White",
+        "character": "Carmen 'Carmy' Berzatto"
+      },
+      {
+        "name": "Ebon Moss-Bachrach",
+        "character": "Richard 'Richie' Jerimovich"
+      },
+      {
+        "name": "Ayo Edebiri",
+        "character": "Sydney Adamu"
+      },
+      {
+        "name": "Lionel Boyce",
+        "character": "Marcus Brooks"
+      },
+      {
+        "name": "Abby Elliott",
+        "character": "Natalie 'Sugar' Berzatto"
+      },
+      {
+        "name": "Matty Matheson",
+        "character": "Neil Fak"
+      },
+      {
+        "name": "Liza Colón-Zayas",
+        "character": "Bettina 'Tina' Marrero"
+      },
+      {
+        "name": "Edwin Lee Gibson",
+        "character": "Ebraheim"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Disney Plus",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/136315-the-bear/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-05": {
+    "directors": [
+      "Mark Gatiss",
+      "Steven Moffat"
+    ],
+    "cast": [
+      {
+        "name": "Benedict Cumberbatch",
+        "character": "Sherlock Holmes"
+      },
+      {
+        "name": "Martin Freeman",
+        "character": "John Watson"
+      }
+    ],
+    "providers": [],
+    "watch_link": null,
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-06": {
+    "directors": [
+      "Charlie Brooker"
+    ],
+    "cast": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/42009-black-mirror/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-07": {
+    "directors": [
+      "Greg Daniels"
+    ],
+    "cast": [
+      {
+        "name": "Rainn Wilson",
+        "character": "Dwight Schrute"
+      },
+      {
+        "name": "John Krasinski",
+        "character": "Jim Halpert"
+      },
+      {
+        "name": "Jenna Fischer",
+        "character": "Pam Beesly"
+      },
+      {
+        "name": "Ed Helms",
+        "character": "Andy Bernard"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Universal+ Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Compra"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/2316-the-office/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-08": {
+    "directors": [
+      "Christian Linke",
+      "Alex Yee"
+    ],
+    "cast": [
+      {
+        "name": "Hailee Steinfeld",
+        "character": "Vi (voice)"
+      },
+      {
+        "name": "Ella Purnell",
+        "character": "Jinx (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/94605-arcane/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-09": {
+    "directors": [
+      "Neil Druckmann",
+      "Craig Mazin"
+    ],
+    "cast": [
+      {
+        "name": "Bella Ramsey",
+        "character": "Ellie Williams"
+      },
+      {
+        "name": "Gabriel Luna",
+        "character": "Tommy Miller"
+      },
+      {
+        "name": "Isabela Merced",
+        "character": "Dina"
+      },
+      {
+        "name": "Young Mazino",
+        "character": "Jesse"
+      }
+    ],
+    "providers": [
+      {
+        "name": "HBO Max",
+        "category": "Assinatura",
+        "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "provider_id": 1899
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "provider_id": 1825
+      },
+      {
+        "name": "Amazon Video",
+        "category": "Compra",
+        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "provider_id": 10
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/100088-the-last-of-us/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "series-10": {
+    "directors": [
+      "Craig Mazin"
+    ],
+    "cast": [
+      {
+        "name": "Jared Harris",
+        "character": "Valery Legasov"
+      },
+      {
+        "name": "Stellan Skarsgård",
+        "character": "Boris Shcherbina"
+      },
+      {
+        "name": "Emily Watson",
+        "character": "Ulana Khomyuk"
+      },
+      {
+        "name": "Paul Ritter",
+        "character": "Anatoly Dyatlov"
+      },
+      {
+        "name": "Jessie Buckley",
+        "character": "Lyudmilla Ignatenko"
+      },
+      {
+        "name": "Adam Nagaitis",
+        "character": "Vasily Ignatenko"
+      },
+      {
+        "name": "Sam Troughton",
+        "character": "Alexandr Akimov"
+      },
+      {
+        "name": "Robert Emms",
+        "character": "Leonid Toptunov"
+      },
+      {
+        "name": "Con O'Neill",
+        "character": "Viktor Bryukhanov"
+      },
+      {
+        "name": "Adrian Rawlins",
+        "character": "Nikolai Fomin"
+      }
+    ],
+    "providers": [
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/87108-chernobyl/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-01": {
+    "directors": [
+      "荒木哲郎"
+    ],
+    "cast": [
+      {
+        "name": "Mamoru Miyano",
+        "character": "Light Yagami (voice)"
+      },
+      {
+        "name": "Kappei Yamaguchi",
+        "character": "L (voice)"
+      },
+      {
+        "name": "Shido Nakamura",
+        "character": "Ryuk (voice)"
+      },
+      {
+        "name": "Aya Hirano",
+        "character": "Misa Amane (voice)"
+      },
+      {
+        "name": "Noriko Hidaka",
+        "character": "Near (voice)"
+      },
+      {
+        "name": "佐々木望",
+        "character": "Mello (voice)"
+      },
+      {
+        "name": "Kimiko Saito",
+        "character": "Rem (voice)"
+      },
+      {
+        "name": "Naoya Uchida",
+        "character": "Soichiro Yagami (voice)"
+      },
+      {
+        "name": "内藤玲",
+        "character": "Touta Matsuda (voice)"
+      },
+      {
+        "name": "Keiji Fujiwara",
+        "character": "Shuichi Aizawa (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura",
+        "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "provider_id": 8
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura",
+        "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+        "provider_id": 1899
+      },
+      {
+        "name": "Claro tv+",
+        "category": "Assinatura",
+        "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
+        "logo_path": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
+        "provider_id": 484
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura",
+        "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+        "provider_id": 1796
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+        "provider_id": 1825
+      },
+      {
+        "name": "Pluto TV",
+        "category": "Com anúncios",
+        "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+        "logo_path": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+        "provider_id": 300
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/13916-death-note/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-02": {
+    "directors": [
+      "林祐一郎",
+      "宍戸淳"
+    ],
+    "cast": [
+      {
+        "name": "Marina Inoue",
+        "character": "Armin Arlert (voice)"
+      },
+      {
+        "name": "Hiro Shimono",
+        "character": "Connie Springer (voice)"
+      },
+      {
+        "name": "Yuki Kaji",
+        "character": "Eren Yeager (voice)"
+      },
+      {
+        "name": "Natsuki Hanae",
+        "character": "Falco Grice (voice)"
+      },
+      {
+        "name": "Ayane Sakura",
+        "character": "Gabi Braun (voice)"
+      },
+      {
+        "name": "谷山紀章",
+        "character": "Jean Kirstein (voice)"
+      },
+      {
+        "name": "Yui Ishikawa",
+        "character": "Mikasa Ackerman (voice)"
+      },
+      {
+        "name": "Yoshimasa Hosoya",
+        "character": "Reiner Braun (voice)"
+      },
+      {
+        "name": "Takehito Koyasu",
+        "character": "Zeke (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/1429-jin-ji-no-ju-ren/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-03": {
+    "directors": [
+      "入江泰浩"
+    ],
+    "cast": [
+      {
+        "name": "Romi Park",
+        "character": "Edward Elric (voice)"
+      },
+      {
+        "name": "Rie Kugimiya",
+        "character": "Alphonse Elric (voice)"
+      },
+      {
+        "name": "Shin-ichiro Miki",
+        "character": "Roy Mustang (voice)"
+      },
+      {
+        "name": "Fumiko Orikasa",
+        "character": "Riza Hawkeye (voice)"
+      },
+      {
+        "name": "高本めぐみ",
+        "character": "Winry Rockbell (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-04": {
+    "directors": [
+      "佐藤卓哉"
+    ],
+    "cast": [
+      {
+        "name": "Mamoru Miyano",
+        "character": "Rintaro Okabe (voice)"
+      },
+      {
+        "name": "今井麻美",
+        "character": "Kurisu Makise (voice)"
+      },
+      {
+        "name": "Kana Hanazawa",
+        "character": "Mayuri Shiina (voice)"
+      },
+      {
+        "name": "Tomokazu Seki",
+        "character": "Itaru Hashida (voice)"
+      },
+      {
+        "name": "田村ゆかり",
+        "character": "Suzuha Amane (voice)"
+      },
+      {
+        "name": "桃井はるこ",
+        "character": "Faris Nyan-Nyan (voice)"
+      },
+      {
+        "name": "Yu Kobayashi",
+        "character": "Luka Urushibara (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura",
+        "logo": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "provider_id": 283
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura",
+        "logo": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "provider_id": 1968
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/42509-steins-gate/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-05": {
+    "directors": [],
+    "cast": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Disney Plus",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Globoplay",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-06": {
+    "directors": [
+      "小島正幸"
+    ],
+    "cast": [
+      {
+        "name": "Hidenobu Kiuchi",
+        "character": "Tenma (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Koiplay Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/30981-monster/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-07": {
+    "directors": [
+      "佐藤雅子"
+    ],
+    "cast": [
+      {
+        "name": "Ayumu Murase",
+        "character": "Shoyo Hinata (voice)"
+      },
+      {
+        "name": "Kaito Ishikawa",
+        "character": "Tobio Kageyama (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Tencent Video",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/60863-haikiyu/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-08": {
+    "directors": [
+      "斎藤圭一郎"
+    ],
+    "cast": [
+      {
+        "name": "Atsumi Tanezaki",
+        "character": "Frieren (voice)"
+      },
+      {
+        "name": "Kana Ichinose",
+        "character": "Fern (voice)"
+      },
+      {
+        "name": "Chiaki Kobayashi",
+        "character": "Stark (voice)"
+      },
+      {
+        "name": "Nobuhiko Okamoto",
+        "character": "Himmel (voice)"
+      },
+      {
+        "name": "Hiroki Touchi",
+        "character": "Heiter (voice)"
+      },
+      {
+        "name": "Yoji Ueda",
+        "character": "Eisen (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "HBO Max Amazon Channel",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/209867-zang-song-nofuriren/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-09": {
+    "directors": [
+      "永居慎平"
+    ],
+    "cast": [
+      {
+        "name": "Makoto Furukawa",
+        "character": "Saitama (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Netflix",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/63926-wanpanman/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  },
+  "anime-10": {
+    "directors": [
+      "伊藤智彦"
+    ],
+    "cast": [
+      {
+        "name": "満島真之介",
+        "character": "29-year-old Satoru Fujinuma (voice)"
+      },
+      {
+        "name": "土屋太鳳",
+        "character": "10-year-old Satoru Fujinuma (voice)"
+      },
+      {
+        "name": "Minami Takayama",
+        "character": "Sachiko Fujinuma (voice)"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Crunchyroll",
+        "category": "Assinatura"
+      },
+      {
+        "name": "Crunchyroll Amazon Channel",
+        "category": "Assinatura"
+      }
+    ],
+    "watch_link": "https://www.themoviedb.org/tv/65249-pu-dakegainai-jie/watch?locale=BR",
+    "region": "BR",
+    "source": "TMDB / JustWatch"
+  }
+}

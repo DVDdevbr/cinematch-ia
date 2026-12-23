@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <title>Meus favoritos | CineMatch IA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/favoritos.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+      <span class="marca-icone" aria-hidden="true">C</span>
+      <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+    </a>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="link-nav " href="index.html">Início</a>
+      <a class="link-nav " href="index.html#catalogo">Explorar</a>
+      <a class="link-nav " href="recomendacoes.html">Recomendações IA</a>
+      <a class="link-nav ativo" href="favoritos.html">Favoritos</a>
+      <a class="link-nav" href="listas.html">Listas</a>
+    </nav>
+    <div class="acoes-topo">
+      <a class="link-entrar" href="conta.html">Minha conta</a>
+      <button class="botao botao-topo" id="botao-sair" type="button">Sair</button>
+    </div>
+  </header>
+  <main class="pagina-favoritos">
+    <section class="cabecalho-favoritos">
+      <span class="sobretitulo">SUA COLEÇÃO PESSOAL</span>
+      <h1>Meus favoritos<span>.</span></h1>
+      <p>Reúna aqui os filmes, séries e animes que você mais ama.</p>
+    </section>
+    <div id="mensagem-favoritos" class="mensagem-favoritos" role="status">Carregando seus favoritos...</div>
+    <section id="lista-favoritos" class="grade-catalogo" aria-live="polite"></section>
+    <a class="botao botao-secundario voltar-catalogo" href="index.html#catalogo">Explorar catálogo <span aria-hidden="true">→</span></a>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/favoritos.js"></script>
+</body>
+</html>

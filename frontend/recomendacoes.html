@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <title>Recomendações com IA | CineMatch</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/listas.css">
+  <link rel="stylesheet" href="css/historico.css">
+  <link rel="stylesheet" href="css/chat-ia.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+      <span class="marca-icone">C</span>
+      <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+    </a>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="link-nav " href="index.html">Início</a>
+      <a class="link-nav ativo" href="recomendacoes.html">Recomendações IA</a>
+      <a class="link-nav " href="listas.html">Listas</a>
+    </nav>
+    <div class="acoes-topo">
+      <a class="link-entrar" href="conta.html">Minha conta</a>
+      <button class="botao botao-topo" id="botao-sair-recomendacoes" type="button">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-historico">
+    <section class="intro-historico">
+      <span class="sobretitulo">SUA PRÓXIMA DESCOBERTA</span>
+      <h1>Recomendações com IA<span>.</span></h1>
+      <p>Converse com a CineMatch IA, refine suas preferências e descubra títulos com recomendações que consideram o contexto da conversa.</p>
+    </section>
+
+    <section class="painel-chat" aria-label="Chat contínuo com a inteligência artificial">
+      <div class="painel-chat-topo">
+        <div>
+          <span class="sobretitulo">CONVERSA PERSONALIZADA</span>
+          <h2>Converse com a CineMatch<span>.</span></h2>
+          <p>Continue perguntando, refine suas preferências e peça novas sugestões sem perder o contexto desta conversa.</p>
+        </div>
+        <div class="acoes-conversa" aria-label="Gerenciar conversas">
+          <div class="acoes-conversa-principais">
+            <label class="seletor-conversa-grupo">
+              <span>Suas conversas</span>
+              <select id="seletor-conversas" aria-label="Escolher uma conversa salva">
+                <option value="">Selecione uma conversa</option>
+              </select>
+            </label>
+            <button class="botao botao-continuar-conversa" id="botao-continuar-conversa" type="button" disabled>
+              <span aria-hidden="true">↪</span> Continuar conversa
+            </button>
+            <button class="botao botao-nova-conversa" id="botao-nova-conversa" type="button">
+              <span aria-hidden="true">＋</span> Nova conversa
+            </button>
+          </div>
+          <div class="acoes-conversa-secundarias">
+            <span class="acoes-conversa-legenda">Conversa aberta</span>
+            <button class="botao-encerrar-conversa" id="botao-encerrar-conversa" type="button" disabled>Encerrar</button>
+            <button class="botao-excluir-conversa" id="botao-excluir-conversa" type="button" disabled>
+              <span aria-hidden="true">⌫</span> Excluir
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mensagens-chat" class="mensagens-chat" aria-live="polite">
+        <div class="chat-vazio"><span>✦</span><h3>Comece uma conversa</h3><p>Crie uma nova conversa e diga o que está procurando. A IA vai manter o contexto enquanto ela estiver aberta.</p></div>
+      </div>
+      <form id="form-chat" class="form-chat">
+        <label class="visualmente-oculto" for="campo-mensagem-chat">Sua mensagem</label>
+        <textarea id="campo-mensagem-chat" minlength="1" maxlength="4000" rows="2" required placeholder="Ex.: Gostei da segunda sugestão. Pode indicar algo com uma atmosfera parecida?" disabled></textarea>
+        <button class="botao" id="botao-enviar-chat" type="submit" disabled>Enviar mensagem <span aria-hidden="true">➤</span></button>
+      </form>
+      <p id="status-chat" class="status-chat" role="status"></p>
+    </section>
+
+
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/lista-catalogo.js"></script>
+  <script src="js/conversas.js"></script>
+  <script src="js/recomendacoes.js"></script>
+</body>
+</html>

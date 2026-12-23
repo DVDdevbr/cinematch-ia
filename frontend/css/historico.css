@@ -1,0 +1,44 @@
+.pagina-historico{width:min(1120px,calc(100% - 48px));margin:0 auto;padding:76px 0 100px;min-height:75vh}
+.intro-historico{margin-bottom:32px}
+.intro-com-acoes{display:flex;align-items:end;justify-content:space-between;gap:24px}
+.intro-historico h1{font:800 clamp(2.4rem,5vw,4rem)/1.08 var(--fonte-titulo,Manrope,sans-serif);letter-spacing:-1.8px;margin:12px 0}
+.intro-historico h1 span,.titulo-resultado h2 span{color:var(--destaque,#ff784f)}
+.intro-historico p{max-width:700px;color:var(--suave,#9699a7);line-height:1.7;margin:0}
+.painel-prompt{padding:26px;border:1px solid var(--borda,rgba(255,255,255,.1));border-radius:15px;background:var(--painel,#141722)}
+.painel-prompt form{display:grid;gap:12px}
+.painel-prompt label{font-weight:700;font-size:.9rem}
+.painel-prompt textarea{width:100%;min-height:145px;resize:vertical;padding:15px;border:1px solid var(--borda,rgba(255,255,255,.1));border-radius:10px;background:#0c0e16;color:var(--texto,#f5f4f2);font:inherit;line-height:1.65;outline:none}
+.painel-prompt textarea:focus{border-color:#ff784f99}
+.rodape-prompt{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rodape-prompt small{color:var(--suave,#9699a7)}
+.mensagem-historico,.mensagem-ia{color:var(--destaque-claro,#ffad8f);font-size:.84rem;line-height:1.6}
+.resultado-recomendacao{padding-top:60px}
+.titulo-resultado h2{font:800 clamp(1.8rem,3vw,2.6rem)/1.15 var(--fonte-titulo,Manrope,sans-serif);margin:9px 0}
+.grade-recomendacoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.card-recomendacao{overflow:hidden;border:1px solid var(--borda,rgba(255,255,255,.1));border-radius:13px;background:var(--painel,#141722)}
+.card-recomendacao-corpo{padding:19px}
+.card-recomendacao h3{font:700 1.12rem var(--fonte-titulo,Manrope,sans-serif);margin:8px 0}
+.card-recomendacao p{color:#b5b5c0;font-size:.83rem;line-height:1.65;margin:0 0 16px}
+.card-recomendacao-meta{font-size:.7rem;letter-spacing:.8px;text-transform:uppercase;color:var(--destaque-claro,#ffad8f)}
+.card-recomendacao a{color:var(--destaque-claro,#ffad8f);font-size:.8rem;font-weight:700;text-decoration:none}
+.link-historico{display:inline-block;margin-top:24px;color:var(--destaque-claro,#ffad8f);font-weight:700;text-decoration:none}
+.estado-historico{padding:24px 0;color:var(--suave,#9699a7)}
+.lista-historico{display:grid;gap:18px}
+.item-historico{padding:23px;border:1px solid var(--borda,rgba(255,255,255,.1));border-radius:14px;background:var(--painel,#141722)}
+.item-historico-topo{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.item-historico-data{color:var(--suave,#9699a7);font-size:.72rem}
+.item-historico-prompt{font-size:.9rem;line-height:1.7;color:#f1f0f3;margin:0 0 15px}
+.item-historico-resposta{color:#b7b7c2;font-size:.83rem;line-height:1.6;margin:0 0 14px}
+.item-historico-titulos{display:flex;flex-wrap:wrap;gap:8px}
+.item-historico-titulos a{padding:7px 10px;border:1px solid var(--borda,rgba(255,255,255,.1));border-radius:20px;color:var(--destaque-claro,#ffad8f);font-size:.74rem;text-decoration:none}
+.botao-excluir-historico{border:1px solid var(--borda,rgba(255,255,255,.14));border-radius:8px;background:transparent;color:#b8b8c2;padding:8px 11px;cursor:pointer}
+.botao-excluir-historico:hover{border-color:#ff785f;color:#ff9a85}
+@media(max-width:760px){.pagina-historico{width:calc(100% - 32px);padding:52px 0 70px}.intro-com-acoes{align-items:start;flex-direction:column}.grade-recomendacoes{grid-template-columns:1fr}.painel-prompt{padding:19px}.rodape-prompt{align-items:start;flex-direction:column}.item-historico-topo{align-items:start;flex-direction:column}}
+
+/* Pôsteres nos resultados da Gemini */
+.card-recomendacao-imagem { display:block; overflow:hidden; aspect-ratio:2/2.25; background:#0b0d14; }
+.card-recomendacao-imagem img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .35s; }
+.card-recomendacao:hover .card-recomendacao-imagem img { transform:scale(1.04); }
+.card-recomendacao-corpo { padding:19px; }
+@media(max-width:760px) { .grade-recomendacoes { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .grade-recomendacoes { grid-template-columns:1fr; } .card-recomendacao-imagem { aspect-ratio:16/9; } }

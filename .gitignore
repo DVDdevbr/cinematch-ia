@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Segredos e configurações locais
+.env
+**/.env
+!**/.env.example
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Ferramentas e sistema
+.DS_Store
+.vscode/
+.idea/
+node_modules/

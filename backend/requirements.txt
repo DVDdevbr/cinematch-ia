@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+email-validator
+google-genai<3.0.0
+passlib[bcrypt]
+python-jose[cryptography]
+slowapi>=0.1.9,<1.0

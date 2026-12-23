@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="description" content="Descubra filmes, séries e animes que combinam com você. Encontre sua próxima história com o CineMatch IA.">
+  <title>CineMatch IA — Sua próxima história começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/listas.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+      <span class="marca-icone" aria-hidden="true">C</span>
+      <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+    </a>
+
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="link-nav ativo" href="index.html">Início</a>
+      <a class="link-nav " href="index.html#catalogo">Explorar</a>
+      <a class="link-nav " href="recomendacoes.html">Recomendações IA</a>
+      <a class="link-nav " href="favoritos.html">Favoritos</a>
+      <a class="link-nav " href="listas.html">Listas</a>
+    </nav>
+
+    <div class="acoes-topo">
+      <a class="link-entrar" href="login.html">Entrar</a>
+      <a class="botao botao-topo" href="cadastro.html">Criar conta <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-carousel" id="destaques" aria-label="Destaques do CineMatch IA" aria-roledescription="carrossel">
+      <div class="carrossel-slides">
+        <article class="carrossel-slide ativo" data-slide="0" aria-hidden="false">
+          <img class="carrossel-imagem" src="https://image.tmdb.org/t/p/w1280/uKc498Sa5V8UTfez75P7EM8Blxp.jpg" alt="" fetchpriority="high">
+          <div class="carrossel-conteudo">
+            <span class="carrossel-selo"><span class="ponto-pulsante"></span> DESTAQUE DO CATÁLOGO</span>
+            <span class="carrossel-categoria">FILME · FICÇÃO CIENTÍFICA · 2010</span>
+            <h1>A Origem</h1>
+            <p>Entre sonhos e realidade, uma missão desafia os limites da mente. Descubra um dos títulos disponíveis no CineMatch IA.</p>
+            <div class="carrossel-acoes">
+              <a class="botao" href="detalhes.html?id=film-01">Ver detalhes <span aria-hidden="true">→</span></a>
+              <a class="botao botao-secundario" href="#catalogo">Explorar catálogo</a>
+            </div>
+          </div>
+          <span class="carrossel-indice">01 <i>/</i> 03</span>
+        </article>
+
+        <article class="carrossel-slide" data-slide="1" aria-hidden="true" inert>
+          <img class="carrossel-imagem" src="https://image.tmdb.org/t/p/w1280/bsNm9z2TJfe0WO3RedPGWQ8mG1X.jpg" alt="" loading="lazy">
+          <div class="carrossel-conteudo">
+            <span class="carrossel-selo"><span class="ponto-pulsante"></span> DESTAQUE DO CATÁLOGO</span>
+            <span class="carrossel-categoria">SÉRIE · DRAMA · CRIME · 2008</span>
+            <h1>Breaking Bad</h1>
+            <p>Uma transformação inesperada leva um professor de química a um universo de escolhas perigosas e consequências extremas.</p>
+            <div class="carrossel-acoes">
+              <a class="botao" href="detalhes.html?id=series-02">Ver detalhes <span aria-hidden="true">→</span></a>
+              <a class="botao botao-secundario" href="#catalogo">Explorar catálogo</a>
+            </div>
+          </div>
+          <span class="carrossel-indice">02 <i>/</i> 03</span>
+        </article>
+
+        <article class="carrossel-slide" data-slide="2" aria-hidden="true" inert>
+          <img class="carrossel-imagem" src="https://image.tmdb.org/t/p/w1280/hmLTIRtVyTHShJl2Wb8LHmvUgJm.jpg" alt="" loading="lazy">
+          <div class="carrossel-conteudo">
+            <span class="carrossel-selo"><span class="ponto-pulsante"></span> DESTAQUE DO CATÁLOGO</span>
+            <span class="carrossel-categoria">SÉRIE · MISTÉRIO · CRIME · 2010</span>
+            <h1>Sherlock</h1>
+            <p>O famoso detetive retorna em uma versão contemporânea, repleta de enigmas, investigação e dedução.</p>
+            <div class="carrossel-acoes">
+              <a class="botao" href="detalhes.html?id=series-05">Ver detalhes <span aria-hidden="true">→</span></a>
+              <a class="botao botao-secundario" href="#catalogo">Explorar catálogo</a>
+            </div>
+          </div>
+          <span class="carrossel-indice">03 <i>/</i> 03</span>
+        </article>
+      </div>
+
+      <div class="carrossel-controles">
+        <div class="carrossel-paginacao" role="group" aria-label="Selecionar destaque">
+          <button class="carrossel-ponto ativo" type="button" data-ir="0" aria-label="Mostrar destaque 1" aria-current="true"></button>
+          <button class="carrossel-ponto" type="button" data-ir="1" aria-label="Mostrar destaque 2" aria-current="false"></button>
+          <button class="carrossel-ponto" type="button" data-ir="2" aria-label="Mostrar destaque 3" aria-current="false"></button>
+        </div>
+        <div class="carrossel-navegacao">
+          <button class="carrossel-seta" type="button" data-direcao="anterior" aria-label="Destaque anterior">‹</button>
+          <button class="carrossel-seta" type="button" data-direcao="proximo" aria-label="Próximo destaque">›</button>
+          <button class="carrossel-pausar" type="button" aria-label="Pausar troca automática" aria-pressed="false">Ⅱ</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa-info" aria-label="Sobre o CineMatch IA">
+      <div><span class="info-icone">✦</span><span><strong>Descoberta inteligente</strong><small>Recomendações com IA</small></span></div>
+      <div><span class="info-icone">◈</span><span><strong>Muitos títulos para explorar</strong><small>Títulos de diferentes plataformas de streaming</small></span></div>
+      <div><span class="info-icone">♡</span><span><strong>Seu espaço pessoal</strong><small>Salve o que você gosta</small></span></div>
+    </section>
+
+    <section id="catalogo" class="secao-catalogo">
+      <div class="cabecalho-secao">
+        <div>
+          <div class="sobretitulo">ESCOLHA SUA PRÓXIMA HISTÓRIA</div>
+          <h2>Explore o catálogo<span>.</span></h2>
+          <p>Encontre algo que combine com seu momento.</p>
+        </div>
+        <div class="contador-catalogo"><strong id="total-titulos">30</strong><span>títulos<br>disponíveis</span></div>
+      </div>
+
+      <div class="barra-filtros">
+        <div class="filtros" role="group" aria-label="Filtrar por categoria">
+          <button class="filtro ativo" type="button" data-tipo="">Todos</button>
+          <button class="filtro" type="button" data-tipo="filme">Filmes</button>
+          <button class="filtro" type="button" data-tipo="série">Séries</button>
+          <button class="filtro" type="button" data-tipo="anime">Animes</button>
+        </div>
+        <label class="campo-busca">
+          <span aria-hidden="true">⌕</span>
+          <input id="busca" type="search" placeholder="Buscar título ou gênero..." autocomplete="off" aria-label="Buscar título ou gênero">
+          <kbd>Ctrl K</kbd>
+        </label>
+      </div>
+
+      <div id="catalogo-lista" class="grade-catalogo" aria-live="polite">
+        <div class="estado-carregamento"><span class="spinner"></span> Preparando sua sessão...</div>
+      </div>
+      <p class="aviso-catalogo" id="aviso-catalogo">Explore livremente. Para receber recomendações personalizadas, entre ou crie sua conta.</p>
+    </section>
+
+    <section class="chamada-ia">
+      <div class="chamada-icone" aria-hidden="true">✦</div>
+      <div><span class="sobretitulo">SEU GOSTO, NOSSO ALGORITMO</span><h2>Não sabe o que assistir?</h2><p>Descreva o que está procurando e receba sugestões personalizadas com inteligência artificial.</p></div>
+      <a class="botao" href="recomendacoes.html">Encontrar meu próximo play <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a class="marca" href="index.html"><span class="marca-icone">C</span><span>Cine<span class="marca-destaque">Match</span><small>IA</small></span></a>
+    <p>Histórias que combinam com você. <span>© 2026 CineMatch IA.</span></p>
+<div class="creditos-imagens">
+      <span>Imagens de filmes e séries: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>.</span>
+      <small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/favoritos-catalogo.js"></script>
+  <script src="js/assistidos-catalogo.js"></script>
+  <script src="js/lista-catalogo.js"></script>
+  <script src="js/carrossel.js"></script>
+</body>
+</html>

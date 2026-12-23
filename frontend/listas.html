@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <title>Minhas listas | CineMatch IA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/favoritos.css">
+  <link rel="stylesheet" href="css/listas.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+      <span class="marca-icone" aria-hidden="true">C</span>
+      <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+    </a>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="link-nav" href="index.html">Início</a>
+      <a class="link-nav" href="index.html#catalogo">Explorar</a>
+      <a class="link-nav" href="recomendacoes.html">Recomendações IA</a>
+      <a class="link-nav" href="favoritos.html">Favoritos</a>
+      <a class="link-nav ativo" href="listas.html" aria-current="page">Listas</a>
+    </nav>
+    <div class="acoes-topo">
+      <a class="link-entrar" href="conta.html">Minha conta</a>
+      <button class="botao botao-topo" id="botao-sair-listas" type="button">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-favoritos">
+    <section class="cabecalho-favoritos">
+      <span class="sobretitulo">SUA COLEÇÃO PESSOAL</span>
+      <h1>Minha lista<span>.</span></h1>
+      <p>Guarde aqui os filmes, séries e animes que deseja encontrar novamente.</p>
+    </section>
+    <div id="mensagem-listas" class="mensagem-favoritos" role="status">Carregando sua lista...</div>
+    <section id="lista-titulos-salvos" class="grade-catalogo" aria-live="polite"></section>
+    <a class="botao botao-secundario voltar-catalogo" href="index.html#catalogo">Explorar catálogo <span aria-hidden="true">→</span></a>
+  </main>
+
+  <footer class="rodape">
+    <a class="marca" href="index.html"><span class="marca-icone">C</span><span>Cine<span class="marca-destaque">Match</span><small>IA</small></span></a>
+    <p>Histórias que combinam com você. <span>© 2026 CineMatch IA.</span></p>
+    <div class="creditos-imagens">
+      <span>Imagens de filmes e séries: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>.</span>
+      <small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/listas.js"></script>
+</body>
+</html>

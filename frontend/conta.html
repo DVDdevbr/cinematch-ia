@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <title>Minha conta | CineMatch IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/conta.css">
+</head>
+<body class="pagina-conta">
+  <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+    <span class="marca-icone" aria-hidden="true">C</span>
+    <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+  </a>
+
+  <main class="cartao-conta painel-perfil">
+    <p class="sobretitulo">SEU ESPAÇO PESSOAL</p>
+    <h1>Minha conta</h1>
+    <p id="estado-conta" class="estado-conta" role="status">Verificando sua sessão...</p>
+    <section id="dados-conta" class="dados-conta" hidden>
+      <div class="avatar-conta" aria-hidden="true">CM</div>
+      <div class="campo-perfil"><span>Nome</span><strong id="conta-nome">—</strong></div>
+      <div class="campo-perfil"><span>E-mail</span><strong id="conta-email">—</strong></div>
+      <div class="campo-perfil"><span>Identificador</span><strong id="conta-id">—</strong></div>
+      <div class="acoes-conta">
+        <a class="botao" href="index.html#catalogo">Explorar catálogo</a>
+        <button class="botao botao-secundario" id="botao-sair-conta" type="button">Sair da conta</button>
+      </div>
+    </section>
+    <div id="conta-sem-sessao" class="conta-sem-sessao" hidden>
+      <p>Não foi possível confirmar uma sessão ativa. Entre novamente para acessar sua conta.</p>
+      <a class="botao" href="login.html">Ir para o login</a>
+    </div>
+    <p class="voltar-conta"><a href="index.html">← Voltar ao início</a></p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/conta.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <title>Detalhes | CineMatch IA</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/listas.css">
+  <link rel="stylesheet" href="css/avaliacoes.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html" aria-label="CineMatch IA - início">
+      <span class="marca-icone" aria-hidden="true">C</span>
+      <span>Cine<span class="marca-destaque">Match</span><small>IA</small></span>
+    </a>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a class="link-nav " href="index.html">Início</a>
+      <a class="link-nav ativo" href="index.html#catalogo">Explorar</a>
+      <a class="link-nav " href="recomendacoes.html">Recomendações IA</a>
+      <a class="link-nav " href="favoritos.html">Favoritos</a>
+      <a class="link-nav " href="listas.html">Listas</a>
+    </nav>
+    <div class="acoes-topo" id="acoes-autenticacao">
+      <a class="link-entrar" href="login.html">Entrar</a>
+      <a class="botao botao-topo" href="cadastro.html">Criar conta</a>
+    </div>
+  </header>
+
+  <main class="pagina-detalhes">
+    <div id="estado-detalhe" class="estado-detalhe">Carregando título...</div>
+    <section id="detalhe" class="detalhe-conteudo" hidden></section>
+    <section id="secao-avaliacoes" class="secao-avaliacoes" hidden>
+      <div class="cabecalho-avaliacoes">
+        <div>
+          <span class="sobretitulo">OPINIÃO DA COMUNIDADE</span>
+          <h2>Avaliações<span>.</span></h2>
+          <p>Veja o que outros usuários acharam deste título.</p>
+        </div>
+        <div class="resumo-notas">
+          <strong id="media-avaliacoes">—</strong>
+          <span class="estrelas-media" aria-label="Média de avaliações">★★★★★</span>
+          <small id="total-avaliacoes">Nenhuma avaliação</small>
+        </div>
+      </div>
+
+      <div class="painel-minha-avaliacao" id="painel-minha-avaliacao">
+        <h3 id="titulo-formulario">Deixe sua avaliação</h3>
+        <p id="aviso-login-avaliacao" class="aviso-login-avaliacao" hidden>Entre na sua conta para avaliar este título. <a href="login.html">Fazer login</a></p>
+        <form id="form-avaliacao" hidden>
+          <label class="rotulo-estrelas" for="nota-selecionada">Sua nota</label>
+          <div class="seletor-estrelas" id="seletor-estrelas" role="radiogroup" aria-label="Escolha uma nota de 1 a 5">
+            <button type="button" class="estrela-opcao" data-nota="1" role="radio" aria-checked="false" aria-label="1 estrela">★</button>
+            <button type="button" class="estrela-opcao" data-nota="2" role="radio" aria-checked="false" aria-label="2 estrelas">★</button>
+            <button type="button" class="estrela-opcao" data-nota="3" role="radio" aria-checked="false" aria-label="3 estrelas">★</button>
+            <button type="button" class="estrela-opcao" data-nota="4" role="radio" aria-checked="false" aria-label="4 estrelas">★</button>
+            <button type="button" class="estrela-opcao" data-nota="5" role="radio" aria-checked="false" aria-label="5 estrelas">★</button>
+          </div>
+          <input type="hidden" id="nota-selecionada" name="score" value="">
+          <label class="campo-comentario" for="comentario-avaliacao">
+            Comentário <span>(opcional, até 500 caracteres)</span>
+            <textarea id="comentario-avaliacao" maxlength="500" rows="4" placeholder="Conte o que achou deste título..."></textarea>
+          </label>
+          <div class="acoes-avaliacao">
+            <button class="botao" id="botao-enviar-avaliacao" type="submit">Enviar avaliação</button>
+            <button class="botao botao-secundario" id="botao-excluir-avaliacao" type="button" hidden>Excluir minha avaliação</button>
+            <span id="mensagem-avaliacao" class="mensagem-avaliacao" role="status"></span>
+          </div>
+        </form>
+      </div>
+
+      <div id="lista-avaliacoes" class="lista-avaliacoes" aria-live="polite">
+        <p class="estado-lista">Carregando avaliações...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/lista-catalogo.js"></script>
+  <script src="js/detalhes.js"></script>
+</body>
+</html>

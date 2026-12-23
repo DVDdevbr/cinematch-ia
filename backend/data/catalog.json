@@ -1,0 +1,452 @@
+[
+  {
+    "id": "film-01",
+    "title": "A Origem",
+    "type": "filme",
+    "year": 2010,
+    "genres": [
+      "ficção científica",
+      "ação",
+      "suspense"
+    ],
+    "synopsis": "Um especialista em invadir sonhos recebe uma missão que desafia os limites entre realidade e imaginação.",
+    "poster": "assets/posters/film-01.jpg",
+    "backdrop": "assets/backdrops/film-01.jpg",
+    "tmdb_id": 27205
+  },
+  {
+    "id": "film-02",
+    "title": "Interestelar",
+    "type": "filme",
+    "year": 2014,
+    "genres": [
+      "ficção científica",
+      "drama",
+      "aventura"
+    ],
+    "synopsis": "Uma equipe parte em uma jornada espacial em busca de um futuro para a humanidade.",
+    "poster": "assets/posters/film-02.jpg",
+    "backdrop": "assets/backdrops/film-02.jpg",
+    "tmdb_id": 157336
+  },
+  {
+    "id": "film-03",
+    "title": "Parasita",
+    "type": "filme",
+    "year": 2019,
+    "genres": [
+      "drama",
+      "suspense",
+      "thriller"
+    ],
+    "synopsis": "Duas famílias de realidades sociais distintas têm seus destinos conectados.",
+    "poster": "assets/posters/film-03.jpg",
+    "backdrop": "assets/backdrops/film-03.jpg",
+    "tmdb_id": 496243
+  },
+  {
+    "id": "film-04",
+    "title": "Entre Facas e Segredos",
+    "type": "filme",
+    "year": 2019,
+    "genres": [
+      "mistério",
+      "comédia",
+      "crime"
+    ],
+    "synopsis": "Um detetive investiga a morte de um patriarca em uma família cheia de segredos.",
+    "poster": "assets/posters/film-04.jpg",
+    "backdrop": "assets/backdrops/film-04.jpg",
+    "tmdb_id": 546554
+  },
+  {
+    "id": "film-05",
+    "title": "O Show de Truman",
+    "type": "filme",
+    "year": 1998,
+    "genres": [
+      "drama",
+      "ficção científica",
+      "comédia"
+    ],
+    "synopsis": "Um homem começa a desconfiar que sua vida aparentemente comum esconde algo extraordinário.",
+    "poster": "assets/posters/film-05.jpg",
+    "backdrop": "assets/backdrops/film-05.jpg",
+    "tmdb_id": 37165
+  },
+  {
+    "id": "film-06",
+    "title": "Whiplash",
+    "type": "filme",
+    "year": 2014,
+    "genres": [
+      "drama",
+      "música"
+    ],
+    "synopsis": "Um jovem baterista enfrenta um instrutor extremamente exigente em busca da excelência.",
+    "poster": "assets/posters/film-06.jpg",
+    "backdrop": "assets/backdrops/film-06.jpg",
+    "tmdb_id": 244786
+  },
+  {
+    "id": "film-07",
+    "title": "Corra!",
+    "type": "filme",
+    "year": 2017,
+    "genres": [
+      "terror",
+      "mistério",
+      "suspense"
+    ],
+    "synopsis": "Uma visita aparentemente tranquila revela acontecimentos perturbadores.",
+    "poster": "assets/posters/film-07.jpg",
+    "backdrop": "assets/backdrops/film-07.jpg",
+    "tmdb_id": 419430
+  },
+  {
+    "id": "film-08",
+    "title": "Mad Max: Estrada da Fúria",
+    "type": "filme",
+    "year": 2015,
+    "genres": [
+      "ação",
+      "aventura",
+      "ficção científica"
+    ],
+    "synopsis": "Em um mundo desértico, fugitivos enfrentam uma perseguição intensa.",
+    "poster": "assets/posters/film-08.jpg",
+    "backdrop": "assets/backdrops/film-08.jpg",
+    "tmdb_id": 76341
+  },
+  {
+    "id": "film-09",
+    "title": "A Viagem de Chihiro",
+    "type": "filme",
+    "year": 2001,
+    "genres": [
+      "animação",
+      "fantasia",
+      "aventura"
+    ],
+    "synopsis": "Uma garota entra em um mundo fantástico e precisa encontrar uma forma de salvar seus pais.",
+    "poster": "assets/posters/film-09.jpg",
+    "backdrop": "assets/backdrops/film-09.jpg",
+    "tmdb_id": 129
+  },
+  {
+    "id": "film-10",
+    "title": "O Grande Hotel Budapeste",
+    "type": "filme",
+    "year": 2014,
+    "genres": [
+      "comédia",
+      "aventura",
+      "drama"
+    ],
+    "synopsis": "As aventuras de um concierge e seu jovem funcionário em um hotel europeu.",
+    "poster": "assets/posters/film-10.jpg",
+    "backdrop": "assets/backdrops/film-10.jpg",
+    "tmdb_id": 120467
+  },
+  {
+    "id": "series-01",
+    "title": "Dark",
+    "type": "série",
+    "year": 2017,
+    "genres": [
+      "mistério",
+      "ficção científica",
+      "suspense"
+    ],
+    "synopsis": "O desaparecimento de crianças revela conexões complexas entre famílias e diferentes épocas.",
+    "poster": "assets/posters/series-01.jpg",
+    "backdrop": "assets/backdrops/series-01.jpg",
+    "tmdb_id": 70523
+  },
+  {
+    "id": "series-02",
+    "title": "Breaking Bad",
+    "type": "série",
+    "year": 2008,
+    "genres": [
+      "drama",
+      "crime",
+      "suspense"
+    ],
+    "synopsis": "Um professor de química passa a tomar decisões extremas após um diagnóstico difícil.",
+    "poster": "assets/posters/series-02.jpg",
+    "backdrop": "assets/backdrops/series-02.jpg",
+    "tmdb_id": 1396
+  },
+  {
+    "id": "series-03",
+    "title": "Stranger Things",
+    "type": "série",
+    "year": 2016,
+    "genres": [
+      "ficção científica",
+      "terror",
+      "aventura"
+    ],
+    "synopsis": "Um grupo de amigos enfrenta eventos sobrenaturais em uma pequena cidade.",
+    "poster": "assets/posters/series-03.jpg",
+    "backdrop": "assets/backdrops/series-03.jpg",
+    "tmdb_id": 66732
+  },
+  {
+    "id": "series-04",
+    "title": "The Bear",
+    "type": "série",
+    "year": 2022,
+    "genres": [
+      "drama",
+      "comédia"
+    ],
+    "synopsis": "Um chef retorna para administrar o restaurante da família e enfrenta desafios pessoais e profissionais.",
+    "poster": "assets/posters/series-04.jpg",
+    "backdrop": "assets/backdrops/series-04.jpg",
+    "tmdb_id": 136315
+  },
+  {
+    "id": "series-05",
+    "title": "Sherlock",
+    "type": "série",
+    "year": 2010,
+    "genres": [
+      "mistério",
+      "crime",
+      "drama"
+    ],
+    "synopsis": "Uma versão contemporânea das investigações do famoso detetive.",
+    "poster": "assets/posters/series-05.jpg",
+    "backdrop": "assets/backdrops/series-05.jpg",
+    "tmdb_id": 19885
+  },
+  {
+    "id": "series-06",
+    "title": "Black Mirror",
+    "type": "série",
+    "year": 2011,
+    "genres": [
+      "ficção científica",
+      "drama",
+      "suspense"
+    ],
+    "synopsis": "Histórias independentes exploram impactos inesperados da tecnologia na sociedade.",
+    "poster": "assets/posters/series-06.jpg",
+    "backdrop": "assets/backdrops/series-06.jpg",
+    "tmdb_id": 42009
+  },
+  {
+    "id": "series-07",
+    "title": "The Office",
+    "type": "série",
+    "year": 2005,
+    "genres": [
+      "comédia"
+    ],
+    "synopsis": "O cotidiano de funcionários de um escritório é retratado em formato de falso documentário.",
+    "poster": "assets/posters/series-07.jpg",
+    "backdrop": "assets/backdrops/series-07.jpg",
+    "tmdb_id": 2316
+  },
+  {
+    "id": "series-08",
+    "title": "Arcane",
+    "type": "série",
+    "year": 2021,
+    "genres": [
+      "animação",
+      "fantasia",
+      "ação",
+      "drama"
+    ],
+    "synopsis": "Duas irmãs seguem caminhos diferentes em cidades marcadas por conflitos e desigualdade.",
+    "poster": "assets/posters/series-08.jpg",
+    "backdrop": "assets/backdrops/series-08.jpg",
+    "tmdb_id": 94605
+  },
+  {
+    "id": "series-09",
+    "title": "The Last of Us",
+    "type": "série",
+    "year": 2023,
+    "genres": [
+      "drama",
+      "aventura",
+      "ficção científica"
+    ],
+    "synopsis": "Dois sobreviventes atravessam um mundo transformado por uma infecção.",
+    "poster": "assets/posters/series-09.jpg",
+    "backdrop": "assets/backdrops/series-09.jpg",
+    "tmdb_id": 100088
+  },
+  {
+    "id": "series-10",
+    "title": "Chernobyl",
+    "type": "série",
+    "year": 2019,
+    "genres": [
+      "drama",
+      "história",
+      "suspense"
+    ],
+    "synopsis": "A minissérie dramatiza a investigação e as consequências de um desastre nuclear.",
+    "poster": "assets/posters/series-10.jpg",
+    "backdrop": "assets/backdrops/series-10.jpg",
+    "tmdb_id": 87108
+  },
+  {
+    "id": "anime-01",
+    "title": "Death Note",
+    "type": "anime",
+    "year": 2006,
+    "genres": [
+      "mistério",
+      "suspense",
+      "sobrenatural"
+    ],
+    "synopsis": "Um estudante encontra um caderno com poder mortal e passa a enfrentar um investigador brilhante.",
+    "poster": "assets/posters/anime-01.jpg",
+    "backdrop": "assets/backdrops/anime-01.jpg",
+    "tmdb_id": 13916
+  },
+  {
+    "id": "anime-02",
+    "title": "Attack on Titan",
+    "type": "anime",
+    "year": 2013,
+    "genres": [
+      "ação",
+      "drama",
+      "mistério",
+      "fantasia"
+    ],
+    "synopsis": "A humanidade luta pela sobrevivência diante de criaturas gigantes e segredos históricos.",
+    "poster": "assets/posters/anime-02.jpg",
+    "backdrop": "assets/backdrops/anime-02.jpg",
+    "tmdb_id": 1429
+  },
+  {
+    "id": "anime-03",
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "type": "anime",
+    "year": 2009,
+    "genres": [
+      "aventura",
+      "fantasia",
+      "drama"
+    ],
+    "synopsis": "Dois irmãos procuram recuperar o que perderam após uma experiência proibida.",
+    "poster": "assets/posters/anime-03.jpg",
+    "backdrop": "assets/backdrops/anime-03.jpg",
+    "tmdb_id": 31911
+  },
+  {
+    "id": "anime-04",
+    "title": "Steins;Gate",
+    "type": "anime",
+    "year": 2011,
+    "genres": [
+      "ficção científica",
+      "mistério",
+      "thriller"
+    ],
+    "synopsis": "Um grupo de amigos descobre consequências inesperadas ao experimentar mensagens no tempo.",
+    "poster": "assets/posters/anime-04.jpg",
+    "backdrop": "assets/backdrops/anime-04.jpg",
+    "tmdb_id": 42509
+  },
+  {
+    "id": "anime-05",
+    "title": "Jujutsu Kaisen",
+    "type": "anime",
+    "year": 2020,
+    "genres": [
+      "ação",
+      "fantasia",
+      "sobrenatural"
+    ],
+    "synopsis": "Um estudante entra no universo de feiticeiros que combatem maldições.",
+    "poster": "assets/posters/anime-05.jpg",
+    "backdrop": "assets/backdrops/anime-05.jpg",
+    "tmdb_id": 95479
+  },
+  {
+    "id": "anime-06",
+    "title": "Monster",
+    "type": "anime",
+    "year": 2004,
+    "genres": [
+      "mistério",
+      "crime",
+      "suspense",
+      "drama"
+    ],
+    "synopsis": "Um médico procura impedir as consequências de uma decisão tomada no passado.",
+    "poster": "assets/posters/anime-06.jpg",
+    "backdrop": "assets/backdrops/anime-06.jpg",
+    "tmdb_id": 30981
+  },
+  {
+    "id": "anime-07",
+    "title": "Haikyuu!!",
+    "type": "anime",
+    "year": 2014,
+    "genres": [
+      "esporte",
+      "comédia",
+      "drama"
+    ],
+    "synopsis": "Um jovem apaixonado por vôlei busca superar limites ao entrar para um time escolar.",
+    "poster": "assets/posters/anime-07.jpg",
+    "backdrop": "assets/backdrops/anime-07.jpg",
+    "tmdb_id": 60863
+  },
+  {
+    "id": "anime-08",
+    "title": "Frieren e a Jornada para o Além",
+    "type": "anime",
+    "year": 2023,
+    "genres": [
+      "fantasia",
+      "aventura",
+      "drama"
+    ],
+    "synopsis": "Uma maga élfica reflete sobre o tempo e as relações humanas após uma grande aventura.",
+    "poster": "assets/posters/anime-08.jpg",
+    "backdrop": "assets/backdrops/anime-08.jpg",
+    "tmdb_id": 209867
+  },
+  {
+    "id": "anime-09",
+    "title": "One Punch Man",
+    "type": "anime",
+    "year": 2015,
+    "genres": [
+      "ação",
+      "comédia",
+      "ficção científica"
+    ],
+    "synopsis": "Um herói capaz de derrotar adversários com um golpe procura um desafio à altura.",
+    "poster": "assets/posters/anime-09.jpg",
+    "backdrop": "assets/backdrops/anime-09.jpg",
+    "tmdb_id": 63926
+  },
+  {
+    "id": "anime-10",
+    "title": "Erased",
+    "type": "anime",
+    "year": 2016,
+    "genres": [
+      "mistério",
+      "suspense",
+      "drama",
+      "ficção científica"
+    ],
+    "synopsis": "Um homem retorna ao passado para tentar impedir uma sequência de tragédias.",
+    "poster": "assets/posters/anime-10.jpg",
+    "backdrop": "assets/backdrops/anime-10.jpg",
+    "tmdb_id": 65249
+  }
+]

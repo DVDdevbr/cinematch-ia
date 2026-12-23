@@ -1,0 +1,44 @@
+.pagina-favoritos{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:88px 0 100px;min-height:75vh}
+.cabecalho-favoritos{margin-bottom:38px}
+.cabecalho-favoritos h1{font-family:var(--fonte-titulo,'Manrope',sans-serif);font-size:clamp(2.4rem,5vw,4rem);line-height:1.08;margin:12px 0}
+.cabecalho-favoritos h1 span{color:var(--destaque,#ff784f)}
+.cabecalho-favoritos p{color:var(--suave,#9699a7);margin:0}
+.mensagem-favoritos{color:var(--suave,#9699a7);padding:22px 0}
+.mensagem-favoritos.erro{color:#ff8c83}
+.mensagem-favoritos.vazio{padding:28px;border:1px solid rgba(255,255,255,.09);border-radius:16px;background:rgba(255,255,255,.025)}
+.botao-favorito{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 14px 14px;padding:8px 13px;min-height:38px;border:1px solid rgba(255,255,255,.13);border-radius:10px;background:linear-gradient(180deg,#1b1d28,#141620);color:#d7d8df;font:700 .78rem 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.botao-favorito:hover{border-color:#ff784f;color:#ff9a79}
+.botao-favorito.ativo{color:#ff8a68;border-color:rgba(255,120,79,.4)}
+.botao-favorito:disabled{opacity:.55;cursor:wait}
+.card-titulo{position:relative}
+.voltar-catalogo{margin-top:30px;display:inline-flex}
+@media(max-width:600px){.pagina-favoritos{width:calc(100% - 32px);padding:58px 0}.cabecalho-favoritos{margin-bottom:24px}}
+
+.botao-favorito .favorito-coracao{font-size:1.05rem;line-height:.8}.botao-favorito:focus-visible{outline:2px solid #ff8a68;outline-offset:3px}.botao-favorito.processando .favorito-coracao{animation:favorito-pulso .65s ease-in-out infinite alternate}@keyframes favorito-pulso{to{transform:scale(1.22)}}
+
+/* Cartões de favoritos: título e coração alinhados na mesma linha */
+.card-favorito .capa-favorito { position: relative; }
+.card-favorito .capa-favorito .poster-card-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.card-favorito .capa-favorito::before,
+.card-favorito .capa-favorito::after { z-index:1; }
+.card-favorito .capa-favorito .capa-tipo,
+.card-favorito .capa-favorito strong { position:relative; z-index:2; }
+.card-favorito .card-conteudo { padding-bottom: 4px; }
+.favorito-titulo-rodape { display:flex; align-items:center; gap:10px; justify-content:space-between; padding:0 12px 13px; min-width:0; }
+.favorito-titulo-rodape h3 { min-width:0; flex:1; margin:0; overflow:hidden; color:#f2f0f1; font:700 .86rem var(--fonte-titulo,'Manrope',sans-serif); text-overflow:ellipsis; white-space:nowrap; }
+.favorito-remover { flex:0 0 34px; width:34px; height:34px; display:inline-flex; align-items:center; justify-content:center; border:1px solid rgba(255,120,79,.28); border-radius:50%; background:rgba(255,120,79,.09); color:#ff8a68; font-size:1.05rem; line-height:1; cursor:pointer; transition:background .2s,border-color .2s,color .2s,transform .2s; }
+.favorito-remover:hover { background:#ff784f; border-color:#ff784f; color:#151018; transform:scale(1.06); }
+.favorito-remover:focus-visible { outline:2px solid #ff9a79; outline-offset:3px; }
+.favorito-remover:disabled { opacity:.55; cursor:wait; }
+.favorito-remover.processando span { animation:favorito-pulso .65s ease-in-out infinite alternate; }
+@media(max-width:600px) { .favorito-titulo-rodape { padding-inline:10px; } }
+
+/* Sem título duplicado abaixo da capa: mantém a ação de remover alinhada à direita. */
+.favorito-titulo-rodape {
+  justify-content: flex-end;
+  min-height: 48px;
+  padding-top: 2px;
+}
+.favorito-remover {
+  margin-left: auto;
+}
